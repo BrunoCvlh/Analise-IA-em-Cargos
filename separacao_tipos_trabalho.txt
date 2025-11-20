@@ -1,0 +1,18 @@
+Inovação e Dados:
+    Cientista Pesquisador, Engenheiro de Software,
+    Engenheiro de IA, Cientista de Dados, Designer Gráfico,
+    Pesquisador de UX.
+
+Estratégia & Suporte:
+    Gerente de Marketing, Analista Financeiro, Suporte ao Cliente,
+    Especialista em RH, Professor(a), Advogado(a).
+
+Operações Essenciais:
+    Motorista de Caminhão, Chef de Cozinha,
+    Mecânico, Trabalhador da Construção, Guarda de Segurança,
+    Trabalhador de Varejo
+
+Saúde e Cuidado:
+    Enfermeiro(a), Médico(a)
+
+
