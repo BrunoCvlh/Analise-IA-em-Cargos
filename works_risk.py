@@ -179,7 +179,6 @@ st.subheader("Probabilidade Média de Automação (2030) por Grupo")
 st.markdown("Compare o risco médio de automação entre os grupos.")
 
 chart = alt.Chart(df_grupos).mark_bar().encode(
-    # AQUI ESTÁ A MUDANÇA: 'labels=False' para remover os nomes dos grupos do eixo X
     x=alt.X('Grupo', title='Grupo', sort='-y', axis=alt.Axis(labels=False)),
     y=alt.Y('Automation_Probability_Group', title='Probabilidade Média de Automação', axis=alt.Axis(format='.1%')),
     color='Grupo',
